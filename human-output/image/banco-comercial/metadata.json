@@ -1,0 +1,26 @@
+{
+  "project": "banco-comercial",
+  "mode": "realista",
+  "aspect_ratio": "16:9",
+  "resolution": "2k",
+  "provider": "higgsfield_mcp",
+  "model": "soul_2",
+  "images": [
+    {
+      "file": "image-01.png",
+      "job_id": "e3e9385b-c65a-4ed0-be56-fc8fb8c1b15b",
+      "prompt_file": "prompt-01.txt",
+      "seed": 551267,
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HHWyK9W5CY5aT3TUEV1rT4hSw6/hf_20260801_164255_e3e9385b-c65a-4ed0-be56-fc8fb8c1b15b.png"
+    },
+    {
+      "file": "image-02.png",
+      "job_id": "2098aa34-3a1c-4dca-8269-3982bbad4b52",
+      "prompt_file": "prompt-02.txt",
+      "seed": 580644,
+      "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HHWyK9W5CY5aT3TUEV1rT4hSw6/hf_20260801_164530_2098aa34-3a1c-4dca-8269-3982bbad4b52.png"
+    }
+  ],
+  "credits_used_approx": 0.24,
+  "date": "2026-08-01"
+}
