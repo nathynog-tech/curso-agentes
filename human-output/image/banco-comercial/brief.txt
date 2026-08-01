@@ -1,0 +1,13 @@
+Pedido original: banco de imagens (stock) para comercial de banco. Sem cor de banco, sem
+logo, imagens bonitas, pessoas diversas, lugares diversos, angulos nao convencionais,
+tudo premium.
+
+Modo: REALISTA (cinematografico comercial)
+Quantidade: 2 (teste inicial, antes de escalar para 30)
+Aspect ratio: 16:9
+Resolucao: 2k
+Provider: Higgsfield MCP (conector), modelo soul_2 (Soul 2.0)
+  - CLI Higgsfield / script scripts/render_image.py NAO existem neste repositorio;
+    render feito direto pelas ferramentas mcp__Higgsfield__*.
+Referencia: nenhuma (sem imagem de referencia neste teste)
+Data: 2026-08-01
