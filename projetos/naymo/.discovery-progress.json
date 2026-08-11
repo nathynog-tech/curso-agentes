@@ -1,0 +1,26 @@
+{
+  "last_completed": "1.1-previa",
+  "next": "1.1-confirmacao",
+  "captured": {
+    "marca": "Naymô",
+    "assinatura": "Histórias feitas à mão.",
+    "essencia": "Transformar histórias em objetos.",
+    "crenca": "Exclusividade não precisa ser luxo.",
+    "personalidade": "Acolhedora, natural, humana, autoral, romântica e brasileira.",
+    "estetica_ancora": "Craft-editorial brasileiro (fibra natural + processo à mostra + calor doméstico)",
+    "paleta_proposta": {
+      "primaria": "#B5613F terracota queimada",
+      "secundaria": "#7C7B4E verde-sálvia",
+      "terciaria": "#C8A97E areia",
+      "fundo_claro": "#F1ECE3 cru quente",
+      "fundo_escuro": "#2A1D14 castanho-nogueira"
+    },
+    "tipografia_proposta": {
+      "display": "Fraunces",
+      "corpo": "Karla",
+      "acento": "Caveat"
+    },
+    "status": "Visual em prévia, aguardando validação da pessoa fundadora. Tom de voz, ferramentas, audiência e aplicações ainda não capturados."
+  },
+  "timestamp": "2026-08-11T14:19:39Z"
+}
